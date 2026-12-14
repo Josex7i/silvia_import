@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silvia Imports | Catálogo Exclusivo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>SILVIA <span>IMPORTS</span></h1>
+                <p>Moda y Accesorios Importados</p>
+            </div>
+            
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar polo, cartera, TH, Guess, talla...">
+            </div>
+        </div>
+
+        <nav class="category-nav">
+            <div class="container nav-links">
+                <a href="#todos" class="nav-btn active" data-filter="todos">Ver Todo</a>
+                <a href="#sec-polos" class="nav-btn" data-filter="polos">Polos</a>
+                <a href="#sec-carteras" class="nav-btn" data-filter="carteras">Carteras</a>
+                <a href="#sec-relojes" class="nav-btn" data-filter="relojes">Relojes y Gorros</a>
+                <a href="#sec-ninos" class="nav-btn" data-filter="ninos">Niños y Buzos</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Estilo Exclusivo a tu Alcance</h2>
+            <p>Marcas originales: Tommy Hilfiger, Guess, Armani Exchange, Calvin Klein, US Polo y GAP.</p>
+        </div>
+    </section>
+
+    <main class="container main-catalog" id="todos">
+        
+        <div id="noResults" class="no-results" style="display: none;">
+            <i class="fas fa-heart-broken"></i>
+            <p>No encontramos productos con esa búsqueda. ¡Intenta con otra palabra o marca!</p>
+        </div>
+
+        <section id="sec-polos" class="catalog-section" data-category="polos">
+            <h2 class="section-title"><span>Polos</span></h2>
+            <div class="products-grid" id="grid-polos"></div>
+        </section>
+
+        <section id="sec-carteras" class="catalog-section" data-category="carteras">
+            <h2 class="section-title"><span>Carteras</span></h2>
+            <div class="products-grid" id="grid-carteras"></div>
+        </section>
+
+        <section id="sec-relojes" class="catalog-section" data-category="relojes">
+            <h2 class="section-title"><span>Relojes y Gorros</span></h2>
+            <div class="products-grid" id="grid-relojes"></div>
+        </section>
+
+        <section id="sec-ninos" class="catalog-section" data-category="ninos">
+            <h2 class="section-title"><span>Niños y Conjuntos</span></h2>
+            <div class="products-grid" id="grid-ninos"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>Silvia Imports</h3>
+            <p>Pedidos directos y consultas por WhatsApp</p>
+            <p class="copyright">&copy; 2026 Silvia Imports. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/51920430889?text=Hola%20Silvia,%20vi%20tu%20cat%C3%A1logo%20web%20y%20me%20gustar%C3%ADa%20hacer%20una%20consulta." 
+       class="whatsapp-float" 
+       target="_blank" 
+       title="Chatear con Silvia por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span>Pedir aquí</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
