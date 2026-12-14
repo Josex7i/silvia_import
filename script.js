@@ -2,24 +2,24 @@
 const productos = [
     // POLOS ADULTO
     { id: 1, nombre: "Polo Verde Camisero", marca: "TOMMY HILFIGER", talla: "L", precio: 90, categoria: "polos", nota: "", foto: "img/polo_verde_camisero.png" },
-    { id: 2, nombre: "Polo Rosado Camisero", marca: "TOMMY HILFIGER", talla: "L", precio: 90, categoria: "polos", nota: "", foto: "img/polo_rosado_camisero.png" },
-    { id: 3, nombre: "Polo Azul Camisero", marca: "TOMMY HILFIGER", talla: "M", precio: 90, categoria: "polos", nota: "", foto: "img/polo_azul_camisero.png" },
-    { id: 4, nombre: "Polo Blanco Camisero con Raya Azul", marca: "TOMMY HILFIGER", talla: "M", precio: 90, categoria: "polos", nota: "", foto: "img/polo_blanco_camisero_raya_azul.png" },
+    { id: 2, nombre: "Polo Rosado Camisero", marca: "TOMMY HILFIGER", talla: "L", precio: 110, categoria: "polos", nota: "", foto: "img/polo_rosado_camisero.png" },
+    { id: 3, nombre: "Polo Azul Camisero", marca: "TOMMY HILFIGER", talla: "M", precio: 110, categoria: "polos", nota: "", foto: "img/polo_azul_camisero.png" },
+    { id: 4, nombre: "Polo Blanco Camisero con Raya Azul", marca: "TOMMY HILFIGER", talla: "M", precio: 110, categoria: "polos", nota: "", foto: "img/polo_blanco_camisero_raya_azul.png" },
     { id: 5, nombre: "Polo Negro con Verde Camuflado", marca: "GUESS", talla: "S", precio: 75, categoria: "polos", nota: "", foto: "img/polo_negro_camuflado.jpeg" },
     { id: 6, nombre: "Polo Azul Cuello Redondo Rayas", marca: "ARMANI", talla: "M", precio: 130, categoria: "polos", nota: "", foto: "img/polo_azul_cuelloredondo.png" },
     { id: 7, nombre: "Polo Plomo con Banderita", marca: "TOMMY HILFIGER", talla: "XL", precio: 100, categoria: "polos", nota: "", foto: "img/polo_plomo_banderita.png" },
     { id: 8, nombre: "Polo Azul con Franja Blanco", marca: "TOMMY HILFIGER", talla: "XL", precio: 100, categoria: "polos", nota: "", foto: "img/polo_azul_franjablanco.png" },
     { id: 9, nombre: "Polo Blanco con Franja Azul", marca: "TOMMY HILFIGER", talla: "S", precio: 100, categoria: "polos", nota: "", foto: "img/polo_blanco_franja_azul.png" },
-    { id: 10, nombre: "Polo Camisero Azul", marca: "ARMANI", talla: "M", precio: 135, categoria: "polos", nota: "", foto: "img/polo_camisero_azul_chispeado.jpeg" },
+    { id: 10, nombre: "Camisa Azul", marca: "ARMANI", talla: "M", precio: 135, categoria: "polos", nota: "", foto: "img/polo_camisero_azul_chispeado.jpeg" },
     { id: 11, nombre: "Polo Rojo con Letras Blanca", marca: "TOMMY HILFIGER", talla: "M", precio: 60, categoria: "polos", nota: "", foto: "img/polo_rojo_letrablanca.jpeg" },
     { id: 12, nombre: "Polo Beige con Letras Negras", marca: "GUESS", talla: "M", precio: 75, categoria: "polos", nota: "", foto: "img/polo_beige_letranegra.jpeg" },
-    { id: 13, nombre: "Polo Verde 3D", marca: "GUESS", talla: "XS", precio: 78, categoria: "polos", nota: "", foto: "img/polo_verde3D.jpeg" },
+    { id: 13, nombre: "Polo Verde Alto Relieve", marca: "GUESS", talla: "XS", precio: 78, categoria: "polos", nota: "", foto: "img/polo_verde3D.jpeg" },
     { id: 14, nombre: "Polo Negro Monogramiado", marca: "GUESS", talla: "XL", precio: 75, categoria: "polos", nota: "", foto: "img/polo_monogramiado.jpeg" },
     { id: 25, nombre: "Polo Negro", marca: "CALVIN KLEIN", talla: "XL", precio: 97, categoria: "polos", nota: "", foto: "img/poloNegroCalvinKlein.jpeg" },
     { id: 33, nombre: "Polo Rosado Pastel", marca: "GUESS", talla: "XL", precio: 75, categoria: "polos", nota: "Talla chica", foto: "img/poloRosadoPastel.jpeg" },
     { id: 34, nombre: "Polo Blanco Denim", marca: "GUESS", talla: "XL", precio: 75, categoria: "polos", nota: "Talla chica", foto: "img/poloBlancoDenin.jpeg" },
-    { id: 35, nombre: "Polo Azul Mujer", marca: "ARMANI", talla: "M", precio: 102, categoria: "polos", nota: "", foto: "img/poloAzulMujer.jpeg" },
-    { id: 36, nombre: "Polo Verde Mujer", marca: "ARMANI", talla: "M", precio: 96, categoria: "polos", nota: "", foto: "img/poloVerdeMujer.jpeg" },
+    { id: 35, nombre: "Polo Azul", marca: "ARMANI", talla: "M", precio: 102, categoria: "polos", nota: "", foto: "img/poloAzulMujer.jpeg" },
+    { id: 36, nombre: "Polo Verde", marca: "ARMANI", talla: "M", precio: 96, categoria: "polos", nota: "", foto: "img/poloVerdeMujer.jpeg" },
 
     // CARTERAS
     { id: 26, nombre: "Cartera Marrón", marca: "TOMMY HILFIGER", talla: "Única", precio: 155, categoria: "carteras", nota: "", foto: "img/carteraMarron.jpeg" },
@@ -33,17 +33,17 @@ const productos = [
     // RELOJES Y GORROS
     { id: 15, nombre: "Reloj Negro c/Dorado con 2 Correas", marca: "GUESS", talla: "Estándar", precio: 260, categoria: "relojes", nota: "", foto: "img/relojNegroDorado.jpeg" },
     { id: 16, nombre: "Reloj Dorado Mujer", marca: "US POLO", talla: "Estándar", precio: 140, categoria: "relojes", nota: "", foto: "img/relojDoradoMujer.jpeg" },
-    { id: 17, nombre: "Reloj Negro / Verde Hombre", marca: "US POLO", talla: "Estándar", precio: 140, categoria: "relojes", nota: "", foto: "img/relojVerdeHombre.jpeg" },
+    { id: 17, nombre: "Reloj Negro/Verde", marca: "US POLO", talla: "Estándar", precio: 140, categoria: "relojes", nota: "", foto: "img/relojVerdeHombre.jpeg" },
     { id: 18, nombre: "Gorro Azul", marca: "US POLO", talla: "Estándar", precio: 85, categoria: "relojes", nota: "", foto: "img/gorroAzul.jpeg" },
     { id: 19, nombre: "Gorro Marrón con Plaquita", marca: "US POLO", talla: "Estándar", precio: 85, categoria: "relojes", nota: "", foto: "img/gorraMarronPlaca.jpeg" },
 
     // NIÑOS Y CONJUNTOS / BUZOS
     { id: 20, nombre: "Polo Plomo con Azul Niño", marca: "TOMMY HILFIGER", talla: "12 - 18 MESES", precio: 55, categoria: "ninos", nota: "", foto: "img/poloPlomoNiño.jpeg" },
-    { id: 21, nombre: "Polo Blanco con Brillo Rosado", marca: "TOMMY HILFIGER", talla: "7 AÑOS (L)", precio: 52, categoria: "ninos", nota: "", foto: "img/poloBlancoBrilloRosado.jpeg" },
+    { id: 21, nombre: "Polo Blanco con Brillo Rosado", marca: "TOMMY HILFIGER", talla: "7 AÑOS (L)", precio: 52, categoria: "ninos", nota: "", foto: "img/poloBlancoBrillorosado.jpeg" },
     { id: 39, nombre: "Polo Blanco", marca: "TOMMY HILFIGER", talla: "7 AÑOS (L)", precio: 52, categoria: "ninos", nota: "", foto: "img/poloBlancoSimpleNiña.jpeg" },
     { id: 22, nombre: "Polo Rosado con Brillo Niña", marca: "TOMMY HILFIGER", talla: "7 AÑOS (L)", precio: 52, categoria: "ninos", nota: "", foto: "img/poloRosadoBrilloNiña.jpeg" },
-    { id: 23, nombre: "Polo Vino con Letra Amarillo Niño", marca: "TOMMY HILFIGER", talla: "12 - 18 MESES", precio: 51, categoria: "ninos", nota: "", foto: "img/poloVinoLetraAmarillo.jpeg" },
-    { id: 24, nombre: "Polo Vino con Letra Amarillo Niño", marca: "TOMMY HILFIGER", talla: "3 - 4 AÑOS", precio: 51, categoria: "ninos", nota: "", foto: "img/poloVinoLetraAmarillo.jpeg" },
+    { id: 23, nombre: "Polo Color Vino Niño", marca: "TOMMY HILFIGER", talla: "12 - 18 MESES", precio: 51, categoria: "ninos", nota: "", foto: "img/poloVinoLetraAmarillo.jpeg" },
+    { id: 24, nombre: "Polo Color Vino Niño ", marca: "TOMMY HILFIGER", talla: "3 - 4 AÑOS", precio: 51, categoria: "ninos", nota: "", foto: "img/poloVinoLetraAmarillo.jpeg" },
     { id: 32, nombre: "Conjunto Buzo + Casaca", marca: "GAP", talla: "M", precio: 295, categoria: "ninos", nota: "Adulto", foto: "img/conjuntoGAP.jpeg" },
     { id: 38, nombre: "Buzo Azul Niño", marca: "TOMMY HILFIGER", talla: "8 - 10 AÑOS", precio: 75, categoria: "ninos", nota: "", foto: "img/buzoAzulNiño.jpeg" }
 ];
